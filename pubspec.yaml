@@ -1,0 +1,48 @@
+name: web_rct
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you want to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the build number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In android/app/build.gradle.kts, buildtypes.release.buildConfigField uses this value.
+# In ios/Runner/Info.plist, CFBundleVersion uses this value.
+version: 1.0.0+1
+
+# This file also contains information about the environment that the project is
+# compatible with.
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your project.
+  # Use with the `CupertinoIcons` class for the Cupertino Icons widget.
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.5
+  web_socket_channel: ^2.4.0
+  flutter_webrtc: ^0.9.36
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+
+  # The following line ensures that the Material Icons font is loaded with your project.
+  # Material icons are no longer included by default on iOS.
+  # source: https://www.google.com/design/icons/
+  uses-material-design: true
+
+  assets:
+    - web/favicon.png
+    - web/icons/Icon-192.png
+    - web/icons/Icon-512.png
+    - web/icons/Icon-maskable-192.png
+    - web/icons/Icon-maskable-512.png
